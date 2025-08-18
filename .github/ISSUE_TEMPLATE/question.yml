@@ -1,0 +1,65 @@
+name: ❓ Question or Discussion
+description: Ask a question or start a discussion about the Todo App
+title: "[Question]: "
+labels: ["question", "discussion"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question about the Todo App? Want to discuss a feature or share feedback? We're here to help!
+
+  - type: checkboxes
+    id: prerequisites
+    attributes:
+      label: Prerequisites
+      description: Please confirm you've done the following before asking your question
+      options:
+        - label: I have read the README and documentation
+          required: true
+        - label: I have searched existing issues and discussions
+          required: true
+
+  - type: dropdown
+    id: question-type
+    attributes:
+      label: Question Type
+      description: What type of question or discussion is this?
+      options:
+        - General Usage Question
+        - Technical Implementation Question
+        - Feature Discussion
+        - Best Practices
+        - Troubleshooting Help
+        - Feedback/Suggestions
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: Please describe your question or discussion topic in detail
+      placeholder: What would you like to know or discuss?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Provide any relevant context that might help us understand your question better
+      placeholder: |
+        For example:
+        - What are you trying to achieve?
+        - What have you already tried?
+        - Any specific constraints or requirements?
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: Additional Information
+      description: Any other details that might be relevant to your question
+      placeholder: Screenshots, code snippets, or other relevant information...

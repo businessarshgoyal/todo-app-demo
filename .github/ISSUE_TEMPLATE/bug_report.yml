@@ -1,0 +1,173 @@
+name: 🐛 Bug Report
+description: Create a report to help us improve the Todo App
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report! Please provide as much detail as possible to help us resolve the issue quickly.
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Prerequisites
+      description: Please confirm the following before submitting your bug report
+      options:
+        - label: I have searched existing issues to ensure this bug hasn't been reported before
+          required: true
+        - label: I have tested this on the latest version of the application
+          required: true
+        - label: I have read the documentation and troubleshooting guide
+          required: true
+
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: Bug Description
+      description: A clear and concise description of what the bug is
+      placeholder: Describe the bug you encountered...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Steps to Reproduce
+      description: Please provide detailed steps to reproduce the behavior
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. Scroll down to '...'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: A clear and concise description of what you expected to happen
+      placeholder: What should have happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual Behavior
+      description: What actually happened when you performed the steps above?
+      placeholder: What actually happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots/Videos
+      description: If applicable, add screenshots or videos to help explain your problem
+      placeholder: Drag and drop images/videos here or paste URLs
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      description: Which browser are you using?
+      options:
+        - Chrome
+        - Firefox
+        - Safari
+        - Edge
+        - Opera
+        - Other (please specify in additional context)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device-type
+    attributes:
+      label: Device Type
+      description: What type of device are you using?
+      options:
+        - Desktop
+        - Mobile
+        - Tablet
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      description: What operating system are you using?
+      placeholder: e.g., Windows 11, macOS 14.0, iOS 17.0, Android 13
+    validations:
+      required: true
+
+  - type: input
+    id: screen-resolution
+    attributes:
+      label: Screen Resolution
+      description: What is your screen resolution?
+      placeholder: e.g., 1920x1080, 1366x768
+
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      description: Which theme were you using when the bug occurred?
+      options:
+        - Light Mode
+        - Dark Mode
+        - System Default
+
+  - type: textarea
+    id: console-errors
+    attributes:
+      label: Console Errors
+      description: Please check the browser console (F12) and paste any error messages
+      placeholder: Paste console errors here...
+      render: javascript
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add any other context about the problem here
+      placeholder: Any additional information that might be helpful...
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Bug Severity
+      description: How severe is this bug?
+      options:
+        - Critical (App is unusable)
+        - High (Major functionality broken)
+        - Medium (Some functionality affected)
+        - Low (Minor issue or cosmetic)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: feature-areas
+    attributes:
+      label: Affected Features
+      description: Which features are affected by this bug? (Select all that apply)
+      options:
+        - label: Adding todos
+        - label: Editing todos
+        - label: Deleting todos
+        - label: Completing/uncompleting todos
+        - label: Filtering (All/Active/Completed)
+        - label: Search functionality
+        - label: Categories/tags
+        - label: Priority levels
+        - label: Due dates
+        - label: Drag and drop
+        - label: Dark/light mode toggle
+        - label: Local storage/persistence
+        - label: Responsive design
+        - label: Accessibility features
