@@ -1,0 +1,11 @@
+export interface Todo {
+  id: string;
+  text: string;
+  completed: boolean;
+  createdAt: Date;
+  priority: 'low' | 'medium' | 'high';
+}
+
+export type TodoFilter = 'all' | 'active' | 'completed';
+
+export type Priority = 'low' | 'medium' | 'high';
