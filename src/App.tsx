@@ -5,6 +5,7 @@ import TodoForm from './components/TodoForm';
 import TodoList from './components/TodoList';
 import ThemeToggle from './components/ThemeToggle';
 import LoadingSpinner from './components/LoadingSpinner';
+import PerfumeLandingPage from './components/PerfumeLandingPage';
 
 const STORAGE_KEY = 'todos-app-data';
 
@@ -264,11 +265,7 @@ function AppContent() {
 }
 
 function App() {
-  return (
-    <ThemeProvider>
-      <AppContent />
-    </ThemeProvider>
-  );
+  return <PerfumeLandingPage />;
 }
 
 export default App;
